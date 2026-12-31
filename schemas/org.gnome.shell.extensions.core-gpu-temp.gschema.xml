@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.core-gpu-temp"
+          path="/org/gnome/shell/extensions/core-gpu-temp/">
+    <key name="refresh-interval" type="i">
+      <default>2</default>
+      <range min="1" max="30"/>
+      <summary>Refresh interval in seconds</summary>
+      <description>Seconds between temperature updates in the top bar.</description>
+    </key>
+    <key name="show-cpu" type="b">
+      <default>true</default>
+      <summary>Show CPU temperature</summary>
+      <description>Show the CPU package temperature in the top bar.</description>
+    </key>
+    <key name="show-gpu" type="b">
+      <default>true</default>
+      <summary>Show GPU temperature</summary>
+      <description>Show the GPU temperature in the top bar.</description>
+    </key>
+    <key name="show-cpu-icon" type="b">
+      <default>true</default>
+      <summary>Show the CPU icon</summary>
+      <description>Show a cpu-symbolic icon before the CPU temperature.</description>
+    </key>
+    <key name="show-gpu-icon" type="b">
+      <default>true</default>
+      <summary>Show the GPU icon</summary>
+      <description>Show a video-display-symbolic icon before the GPU temperature.</description>
+    </key>
+    <key name="show-labels" type="b">
+      <default>true</default>
+      <summary>Show CPU and GPU labels</summary>
+      <description>Show the CPU and GPU words before the temperatures.</description>
+    </key>
+    <key name="show-unit" type="b">
+      <default>true</default>
+      <summary>Show the temperature unit</summary>
+      <description>Show the degree unit after temperatures in the top bar.</description>
+    </key>
+    <key name="decimal-places" type="i">
+      <default>0</default>
+      <range min="0" max="1"/>
+      <summary>Decimal places</summary>
+      <description>Number of decimal places shown for temperatures, 0 or 1.</description>
+    </key>
+    <key name="show-gpu-util" type="b">
+      <default>false</default>
+      <summary>Show GPU utilisation in the top bar</summary>
+      <description>Show the GPU utilisation percentage after the GPU temperature.</description>
+    </key>
+    <key name="bold-values" type="b">
+      <default>true</default>
+      <summary>Bold temperature values</summary>
+      <description>Show temperature values in bold.</description>
+    </key>
+    <key name="text-size" type="i">
+      <default>0</default>
+      <range min="0" max="2"/>
+      <summary>Top bar text size</summary>
+      <description>0 is the panel default size, 1 is large, 2 is extra large.</description>
+    </key>
+    <key name="color-scheme" type="i">
+      <default>0</default>
+      <range min="0" max="2"/>
+      <summary>Colour scheme</summary>
+      <description>0 uses the theme state colours (orange then red), 1 is monochrome, 2 uses the custom warning and critical colours.</description>
+    </key>
+    <key name="warning-color" type="s">
+      <default>"#e5a50f"</default>
+      <summary>Warning colour</summary>
+      <description>Hex colour used at or above the warning threshold in the custom colour scheme.</description>
+    </key>
+    <key name="critical-color" type="s">
+      <default>"#ff5f56"</default>
+      <summary>Critical colour</summary>
+      <description>Hex colour used at or above the critical threshold in the custom colour scheme.</description>
+    </key>
+    <key name="panel-position" type="i">
+      <default>0</default>
+      <range min="0" max="2"/>
+      <summary>Panel position</summary>
+      <description>0 places the indicator at the right of the top bar, 1 in the center, 2 at the left.</description>
+    </key>
+    <key name="show-details" type="b">
+      <default>true</default>
+      <summary>Show sensor details in the menu</summary>
+      <description>List every CPU, GPU and NVMe sensor in the dropdown menu.</description>
+    </key>
+    <key name="show-graphs" type="b">
+      <default>true</default>
+      <summary>Show graphs in the menu</summary>
+      <description>Draw temperature history sparklines in the dropdown menu.</description>
+    </key>
+    <key name="graph-history" type="i">
+      <default>40</default>
+      <range min="10" max="120"/>
+      <summary>Graph history samples</summary>
+      <description>How many recent samples the menu graphs keep.</description>
+    </key>
+    <key name="use-fahrenheit" type="b">
+      <default>false</default>
+      <summary>Use Fahrenheit</summary>
+      <description>Show temperatures in Fahrenheit instead of Celsius.</description>
+    </key>
+    <key name="warning-threshold" type="i">
+      <default>70</default>
+      <range min="30" max="120"/>
+      <summary>Warning threshold in degrees Celsius</summary>
+      <description>Labels turn orange at or above this temperature.</description>
+    </key>
+    <key name="critical-threshold" type="i">
+      <default>85</default>
+      <range min="40" max="150"/>
+      <summary>Critical threshold in degrees Celsius</summary>
+      <description>Labels turn red at or above this temperature.</description>
+    </key>
+  </schema>
+</schemalist>

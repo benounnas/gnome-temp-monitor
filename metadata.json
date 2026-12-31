@@ -1,0 +1,9 @@
+{
+  "uuid": "core-gpu-temp@benounnas.dev",
+  "name": "Core and GPU Temps",
+  "description": "Shows CPU and GPU temperature in the top bar with icons, state colours, history sparklines, and thermal, GPU utilisation, and memory bars in the popup menu. Customisable icons, labels, unit, decimals, colours, text size, panel position and thresholds. Reads CPU temperatures from hwmon (k10temp, coretemp, zenpower), AMD and Intel GPU temperatures from hwmon, and NVIDIA GPU temperature, utilisation, memory and power from nvidia-smi. Local only, no network access and no external assets.",
+  "url": "https://github.com/benounnas/gnome-temp-monitor",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.core-gpu-temp",
+  "version-name": "2.0.0"
+}

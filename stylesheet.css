@@ -1,0 +1,106 @@
+/* Core and GPU Temps styling.
+   Flat colour only: no gradients, no pill shapes, square corners on the
+   drawn bars. Temperature state colours match sensors.js thresholds. */
+
+.temp-indicator-box {
+  spacing: 0px;
+}
+
+.temp-indicator-text {
+  margin-left: 4px;
+}
+
+.temp-value-label {
+  margin-left: 4px;
+}
+
+.temp-gpu-util-label {
+  margin-left: 5px;
+}
+
+.temp-separator {
+  width: 12px;
+}
+
+/* State colours for the default colour scheme. */
+.temp-warning {
+  color: #e5a50f;
+}
+
+.temp-critical {
+  color: #ff5f56;
+  font-weight: bold;
+}
+
+/* Optional bold values and text sizes, set from preferences. */
+.temp-bold-values .temp-value-label,
+.temp-bold-values .temp-menu-value {
+  font-weight: bold;
+}
+
+.temp-text-large .temp-indicator-label,
+.temp-text-large .temp-indicator-text,
+.temp-text-large .temp-value-label,
+.temp-text-large .temp-gpu-util-label {
+  font-size: 13pt;
+}
+
+.temp-text-xlarge .temp-indicator-label,
+.temp-text-xlarge .temp-indicator-text,
+.temp-text-xlarge .temp-value-label,
+.temp-text-xlarge .temp-gpu-util-label {
+  font-size: 15pt;
+}
+
+/* Popup menu rows. */
+.temp-hero-item {
+  padding-top: 8px;
+  padding-bottom: 4px;
+}
+
+.temp-graph-item {
+  padding-top: 2px;
+  padding-bottom: 6px;
+}
+
+.temp-info-item {
+  padding-top: 4px;
+  padding-bottom: 5px;
+}
+
+.temp-menu-title {
+  font-weight: bold;
+  font-size: 10.5pt;
+}
+
+.temp-menu-subtitle {
+  font-size: 9pt;
+  margin-top: 1px;
+}
+
+.temp-menu-key {
+  font-size: 9.5pt;
+}
+
+.temp-hero-value {
+  font-size: 18pt;
+  font-weight: bold;
+  margin-left: 16px;
+}
+
+.temp-menu-value {
+  font-size: 9.5pt;
+  margin-left: 16px;
+}
+
+/* Drawn popup graphs and percentage bars. */
+.temp-sparkline {
+  width: 280px;
+  height: 40px;
+  margin-top: 2px;
+}
+
+.temp-bar {
+  height: 5px;
+  margin-top: 5px;
+}
