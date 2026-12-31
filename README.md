@@ -1,5 +1,7 @@
 # Core and GPU Temps
 
+![Core and GPU Temps screenshot](screenshot.png)
+
 GNOME Shell extension that displays live CPU and GPU temperatures in the top bar, with a popup menu showing history sparklines, percentage bars, and per-sensor readings.
 
 - Targets GNOME Shell 45 through 50.
@@ -25,7 +27,7 @@ GNOME Shell extension that displays live CPU and GPU temperatures in the top bar
 
 ### From GNOME Extensions (recommended)
 
-Install from `extensions.gnome.org` or through the GNOME Extension Manager app.
+Install from [GNOME Shell Extensions](https://extensions.gnome.org/extension/12574/core-and-gpu-temps/) or through the GNOME Extension Manager app.
 
 ### From source
 
